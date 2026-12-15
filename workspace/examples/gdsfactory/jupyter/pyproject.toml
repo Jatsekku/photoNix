@@ -1,0 +1,7 @@
+[project]
+name = "gdsfactory_tidy3d"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "gdsfactory>=9.51.0",
+]
